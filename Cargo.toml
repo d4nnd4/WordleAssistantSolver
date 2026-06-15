@@ -1,0 +1,14 @@
+[package]
+name = "wordle-solver"
+version = "0.1.0"
+edition = "2021"
+description = "An entropy-based Wordle solver with an interactive REPL. Works for classic Wordle and any custom word-guessing game (configurable length + custom dictionaries)."
+license = "MIT"
+
+[[bin]]
+name = "wordle-solver"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
